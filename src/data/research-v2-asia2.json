@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "singapore",
+    "cn": "新加坡",
+    "en": "SINGAPORE",
+    "country": "新加坡",
+    "group": "asia",
+    "landmark": { "name": "滨海湾金沙", "en": "Marina Bay Sands", "type": "marinaBaySands", "note": "三座塔楼与船形空中花园，滨海湾地标" },
+    "scene": { "composition": "tower", "street": "新加坡河畔与店屋街区", "water": "sea", "hills": "none", "trees": "雨树、棕榈", "weather": "热带晴朗", "styles": ["shophouse", "modernGlass", "colonial"] },
+    "signatureBuildings": [
+      { "name": "加东店屋", "style": "shophouse", "why": "五脚基连廊、彩色灰泥与木百叶窗" },
+      { "name": "殖民时期市政建筑", "style": "colonial", "why": "白色石膏、深廊与拱窗" },
+      { "name": "滨海湾玻璃塔楼", "style": "modernGlass", "why": "曲面玻璃、空中花园与密集天桥" }
+    ],
+    "palette": { "accent": "#C25B4A", "colors": ["#E3D4BD", "#8FA7A0", "#C9A46A"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["加东叻沙", "老巴刹", "南洋咖啡"],
+    "details": ["五脚基骑楼长廊", "彩色木百叶窗", "雨树浓密树冠", "熟食中心招牌", "滨海湾水面反光"],
+    "reference_urls": ["https://www.marinabaysands.com/", "https://en.wikipedia.org/wiki/Marina_Bay_Sands", "https://en.wikipedia.org/wiki/Katong"]
+  },
+  {
+    "slug": "hong-kong",
+    "cn": "香港",
+    "en": "HONG KONG",
+    "country": "中国",
+    "group": "asia",
+    "landmark": { "name": "中银大厦", "en": "Bank of China Tower", "type": "bankOfChina", "note": "贝聿铭设计的三角几何玻璃塔楼，尖顶如刀锋，俯瞰维多利亚港" },
+    "scene": { "composition": "tower", "street": "中环石板街与上环唐楼", "water": "sea", "hills": "hill", "trees": "细叶榕、樟树", "weather": "湿润薄雾", "styles": ["qilou", "artDeco", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "上环骑楼唐楼", "style": "qilou", "why": "骑楼廊道、窄长楼身与铁花阳台" },
+      { "name": "湾仔旧街市", "style": "artDeco", "why": "流线型转角、横向长窗与装饰线脚" },
+      { "name": "中环摩天楼群", "style": "modernGlass", "why": "玻璃幕墙与空中天桥相连，从山海之间向上生长" }
+    ],
+    "palette": { "accent": "#B03A2E", "colors": ["#D9D1C1", "#5F7D7C", "#A57C52"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["莲香楼", "镛记", "泰昌饼家"],
+    "details": ["上环唐楼铁窗", "霓虹招牌层层叠影", "叮叮电车轨迹", "石板街雨后反光", "维港天星小轮"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Bank_of_China_Tower", "https://en.wikipedia.org/wiki/Pottinger_Street", "https://en.wikipedia.org/wiki/Tong_lau"]
+  },
+  {
+    "slug": "macau",
+    "cn": "澳门",
+    "en": "MACAU",
+    "country": "中国",
+    "group": "asia",
+    "landmark": { "name": "大三巴牌坊", "en": "Ruins of St. Paul's", "type": "stPaulsRuins", "note": "仅存巴洛克式教堂前壁，叠柱、浮雕与三角山花" },
+    "scene": { "composition": "street", "street": "大三巴斜巷与手信街", "water": "sea", "hills": "hill", "trees": "老榕树、假菩提树", "weather": "晴间薄雾", "styles": ["pombaline", "chineseBrick", "artDeco"] },
+    "signatureBuildings": [
+      { "name": "议事亭前地葡式建筑", "style": "pombaline", "why": "粉黄灰泥立面、白色线脚与铁艺阳台" },
+      { "name": "福隆新街唐楼", "style": "chineseBrick", "why": "青砖窄楼、趟栊门与骑楼底商连成一片" },
+      { "name": "新马路老骑楼", "style": "artDeco", "why": "流线型转角、横向窗带与简洁装饰线脚" }
+    ],
+    "palette": { "accent": "#A94F45", "colors": ["#EAD9B8", "#7F9A8B", "#C98C6D"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["钜记饼家", "咀香园饼家", "义顺牛奶"],
+    "details": ["大三巴前石阶", "葡式碎石路面", "薄荷绿百叶窗", "手信店杏仁饼铁盒", "老榕树垂落气根"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Ruins_of_St._Paul%27s", "https://en.wikipedia.org/wiki/Senado_Square", "https://en.wikipedia.org/wiki/Macau"]
+  },
+  {
+    "slug": "dubai",
+    "cn": "迪拜",
+    "en": "DUBAI",
+    "country": "阿联酋",
+    "group": "asia",
+    "landmark": { "name": "哈利法塔", "en": "Burj Khalifa", "type": "burjKhalifa", "note": "828 米高的阶梯式塔身，尖塔直入沙漠天空，玻璃幕墙映着天光" },
+    "scene": { "composition": "tower", "street": "迪拜河畔阿尔法希迪老城", "water": "river", "hills": "none", "trees": "椰枣树、棕榈", "weather": "炎热晴朗", "styles": ["stucco", "tropicalModern", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "阿尔法希迪风塔民居", "style": "stucco", "why": "珊瑚石与石膏墙面、方形风塔开孔与内庭院" },
+      { "name": "朱美拉海滨低层住宅", "style": "tropicalModern", "why": "白色体块、遮阳格栅与平屋顶，面向海湾" },
+      { "name": "迪拜市中心玻璃塔群", "style": "modernGlass", "why": "流线玻璃幕墙、退台与尖塔，反射沙漠强光" }
+    ],
+    "palette": { "accent": "#B9793F", "colors": ["#E8D8BE", "#9D7E5E", "#6C8E9E"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["مطعم الملا", "بيت الشاي العربي", "سوق الذهب"],
+    "details": ["风塔方形开孔", "珊瑚石砌成厚墙", "金色香料堆成小山", "迪拜河木制帆船", "玻璃幕墙映着天光"],
+    "reference_urls": ["https://www.burjkhalifa.ae/en/", "https://en.wikipedia.org/wiki/Burj_Khalifa", "https://en.wikipedia.org/wiki/Al_Bastakiya"]
+  },
+  {
+    "slug": "kuala-lumpur",
+    "cn": "吉隆坡",
+    "en": "KUALA LUMPUR",
+    "country": "马来西亚",
+    "group": "asia",
+    "landmark": { "name": "双峰塔", "en": "Petronas Towers", "type": "petronas", "note": "双塔以空中天桥相连，八角星平面层层收分，银灰金属与玻璃" },
+    "scene": { "composition": "tower", "street": "茨厂街与鬼仔巷", "water": "none", "hills": "hill", "trees": "雨树、棕榈", "weather": "午后雷阵雨", "styles": ["shophouse", "colonial", "artDeco"] },
+    "signatureBuildings": [
+      { "name": "茨厂街店屋", "style": "shophouse", "why": "五脚基、彩色灰泥与中文招牌沿街连成一片" },
+      { "name": "苏丹阿都沙末大厦", "style": "colonial", "why": "摩尔式拱廊、铜穹顶与白色石膏墙面" },
+      { "name": "中央艺术坊", "style": "artDeco", "why": "装饰艺术立面、蓝色窗框与拱形入口" }
+    ],
+    "palette": { "accent": "#B24C3A", "colors": ["#DED0B8", "#738A6E", "#A78352"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["茨厂街", "镒记茶餐馆", "丽丰牛肉面"],
+    "details": ["五脚基骑楼廊", "茨厂街红灯笼", "热带雨树遮荫", "清真寺铜穹顶", "双塔空中天桥"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Petronas_Towers", "https://www.petronas.com/", "https://en.wikipedia.org/wiki/Petaling_Street"]
+  },
+  {
+    "slug": "mumbai",
+    "cn": "孟买",
+    "en": "MUMBAI",
+    "country": "印度",
+    "group": "asia",
+    "landmark": { "name": "印度门", "en": "Gateway of India", "type": "gatewayIndia", "note": "玄武岩拱门与四座小塔，中央穹顶面向阿拉伯海" },
+    "scene": { "composition": "coast", "street": "要塞区维多利亚街与科拉巴市集", "water": "sea", "hills": "none", "trees": "榕树、椰子树", "weather": "季风湿热", "styles": ["victorian", "artDeco", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "孟买高等法院", "style": "victorian", "why": "深色玄武岩石墙、尖拱券与繁复石雕" },
+      { "name": "海洋大道装饰艺术公寓", "style": "artDeco", "why": "流线型立面、圆弧阳台与横向窗带" },
+      { "name": "班德拉库尔拉玻璃塔群", "style": "modernGlass", "why": "玻璃幕墙与不规则体块，围绕海湾生长" }
+    ],
+    "palette": { "accent": "#C2743E", "colors": ["#D8C7AE", "#64737A", "#A85C42"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["वडा पाव", "मसाला चाय", "भेळ"],
+    "details": ["玄武岩雕拱门", "装饰艺术阳台", "阿拉伯海潮线", "达巴瓦拉饭盒", "榕树气根垂落"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Gateway_of_India", "https://en.wikipedia.org/wiki/Marine_Drive,_Mumbai", "https://en.wikipedia.org/wiki/Bombay_High_Court"]
+  },
+  {
+    "slug": "osaka",
+    "cn": "大阪",
+    "en": "OSAKA",
+    "country": "日本",
+    "group": "asia",
+    "landmark": { "name": "大阪城天守阁", "en": "Osaka Castle", "type": "osakaCastle", "note": "五重天守立于石垣之上，白墙绿瓦，檐角饰金" },
+    "scene": { "composition": "tower", "street": "道顿堀川岸与法善寺横丁", "water": "canal", "hills": "none", "trees": "垂柳、樱花", "weather": "晴朗", "styles": ["machiya", "artDeco", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "法善寺横丁町家", "style": "machiya", "why": "细长木格子门面、虫笼窗与深色瓦檐" },
+      { "name": "大阪瓦斯大楼", "style": "artDeco", "why": "花岗岩基座、竖向线条与装饰浮雕" },
+      { "name": "梅田玻璃塔群", "style": "modernGlass", "why": "玻璃幕墙、空中连廊与巨型地下街入口" }
+    ],
+    "palette": { "accent": "#B84636", "colors": ["#E0D2BB", "#62717B", "#A78B5B"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["かに道楽", "たこ焼", "串カツ"],
+    "details": ["千鸟破风山墙", "白墙绿瓦天守", "道顿堀霓虹灯", "木格子町家门", "河岸垂柳倒影"],
+    "reference_urls": ["https://www.osakacastle.net/", "https://en.wikipedia.org/wiki/Osaka_Castle", "https://en.wikipedia.org/wiki/Dotonbori"]
+  },
+  {
+    "slug": "bangkok",
+    "cn": "曼谷",
+    "en": "BANGKOK",
+    "country": "泰国",
+    "group": "asia",
+    "landmark": { "name": "郑王庙", "en": "Wat Arun", "type": "watArun", "note": "昭披耶河西岸的瓷片镶嵌佛塔，中央尖塔高耸，四塔环绕" },
+    "scene": { "composition": "coast", "street": "耀华力路唐人街与昭披耶河畔", "water": "river", "hills": "none", "trees": "菩提树、椰子树", "weather": "炎热潮湿", "styles": ["shophouse", "colonial", "artDeco"] },
+    "signatureBuildings": [
+      { "name": "耀华力路金行店屋", "style": "shophouse", "why": "窄高骑楼、金字招牌与彩色灰泥山花" },
+      { "name": "拉达那哥欣官署建筑", "style": "colonial", "why": "白色抹灰、多层坡屋顶与西式柱廊" },
+      { "name": "华兰蓬火车站", "style": "artDeco", "why": "半圆拱窗、竖向壁柱与钟塔" }
+    ],
+    "palette": { "accent": "#B07A2E", "colors": ["#E7D6B8", "#5E7C6E", "#B65C42"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["เยาวราช", "สมบูรณ์โภชนา", "ข้าวมันไก่"],
+    "details": ["瓷片镶嵌塔身", "昭披耶河渡船", "金色尖顶佛塔", "耀华力路金行招牌", "骑楼彩色灰泥"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Wat_Arun", "https://en.wikipedia.org/wiki/Yaowarat_Road", "https://en.wikipedia.org/wiki/Chao_Phraya_River"]
+  }
+]

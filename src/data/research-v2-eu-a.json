@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "milan",
+    "cn": "米兰",
+    "en": "MILAN",
+    "country": "意大利",
+    "group": "europe",
+    "landmark": { "name": "米兰大教堂", "en": "Duomo di Milano", "type": "duomoMilan", "note": "哥特式尖塔群与白色大理石立面" },
+    "scene": { "composition": "street", "street": "埃马努埃莱二世拱廊与老城街巷", "water": "none", "hills": "none", "trees": "欧洲七叶树", "weather": "明亮间云", "styles": ["liberty", "palazzo", "altbau"] },
+    "signatureBuildings": [
+      { "name": "自由风格公寓", "style": "liberty", "why": "花卉铁艺、弧形阳台、浅色灰泥" },
+      { "name": "米兰式庭院楼", "style": "palazzo", "why": "内院、连续拱廊、厚重石墙" },
+      { "name": "十九世纪沿街公寓", "style": "altbau", "why": "规整窗阵、浅色抹灰、底层商铺" }
+    ],
+    "palette": { "accent": "#B45A45", "colors": ["#E0D4C0", "#9A8F7E", "#C7A46A"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BAR CENTRALE", "PANIFICIO", "GELATERIA"],
+    "details": ["拱廊玻璃顶棚", "黄色有轨电车", "科瓦咖啡馆遮阳棚", "灰色石板路面", "街角绿色报亭"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Duomo_di_Milano", "https://en.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II", "https://www.duomomilano.it/en/"]
+  },
+  {
+    "slug": "edinburgh",
+    "cn": "爱丁堡",
+    "en": "EDINBURGH",
+    "country": "英国",
+    "group": "europe",
+    "landmark": { "name": "爱丁堡城堡", "en": "Edinburgh Castle", "type": "edinburghCastle", "note": "火山岩顶的花岗岩城堡，塔楼城垛与炮台层叠" },
+    "scene": { "composition": "hill", "street": "皇家英里大道与老城石巷", "water": "none", "hills": "hill", "trees": "椴树、花楸", "weather": "多云有风", "styles": ["georgian", "edinburghStone", "victorian"] },
+    "signatureBuildings": [
+      { "name": "老城石造联排楼", "style": "edinburghStone", "why": "灰砂岩墙面、陡坡屋顶与成排烟囱帽" },
+      { "name": "新城乔治式排屋", "style": "georgian", "why": "对称砖立面、扇形气窗与黑色铁栏" },
+      { "name": "维多利亚式酒馆门面", "style": "victorian", "why": "深色木饰、凸窗与彩绘招牌" }
+    ],
+    "palette": { "accent": "#8E4B3C", "colors": ["#D6CDBC", "#8A8B7E", "#6B5D50"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["ROYAL MILE TAVERN", "MAKARS", "GREYFRIARS"],
+    "details": ["烟熏灰砂岩墙", "屋顶烟囱帽群", "灰色鹅卵石路面", "街角红色电话亭", "石砌拱门巷口"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Edinburgh_Castle", "https://en.wikipedia.org/wiki/Royal_Mile", "https://www.edinburghcastle.scot/"]
+  },
+  {
+    "slug": "amsterdam",
+    "cn": "阿姆斯特丹",
+    "en": "AMSTERDAM",
+    "country": "荷兰",
+    "group": "europe",
+    "landmark": { "name": "阿姆斯特丹运河屋", "en": "Amsterdam Canal Houses", "type": "canalHouses", "note": "窄面宽山墙联排屋沿运河排开，砖红与深绿倒映水面" },
+    "scene": { "composition": "canal", "street": "绅士运河与九小街巷", "water": "canal", "hills": "none", "trees": "榆树", "weather": "微雨转晴", "styles": ["canalGable", "artNouveau", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "山墙运河屋", "style": "canalGable", "why": "窄立面、阶梯或钟形山墙、屋顶吊货钩" },
+      { "name": "新艺术风格公寓", "style": "artNouveau", "why": "曲线窗框、彩釉砖与花卉铁艺" },
+      { "name": "玻璃幕墙运河楼", "style": "modernGlass", "why": "大面积玻璃、细钢框与水面反光" }
+    ],
+    "palette": { "accent": "#A64B3C", "colors": ["#D8C9B4", "#6E7B6A", "#8C5A44"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BAKKERIJ", "KAASWINKEL", "FIETSENMAKER"],
+    "details": ["阶梯式砖砌山墙", "屋顶吊货铁钩", "深绿色木门板", "运河石砌拱桥", "窗台红色天竺葵"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Canals_of_Amsterdam", "https://en.wikipedia.org/wiki/Amsterdam", "https://www.iamsterdam.com/"]
+  },
+  {
+    "slug": "barcelona",
+    "cn": "巴塞罗那",
+    "en": "BARCELONA",
+    "country": "西班牙",
+    "group": "europe",
+    "landmark": { "name": "圣家堂", "en": "Sagrada Família", "type": "sagradaFamilia", "note": "高迪的尖塔群如石造森林，彩窗与雕塑布满立面" },
+    "scene": { "composition": "street", "street": "扩展区格拉西亚大道街景", "water": "none", "hills": "hill", "trees": "悬铃木", "weather": "阳光明亮", "styles": ["modernisme", "haussmann", "baroque"] },
+    "signatureBuildings": [
+      { "name": "现代主义公寓楼", "style": "modernisme", "why": "波浪形石立面、马赛克拼贴与铁艺阳台" },
+      { "name": "扩展区转角住宅", "style": "haussmann", "why": "八角切角、连续阳台与浅色石材" },
+      { "name": "哥特老城石宅", "style": "baroque", "why": "厚重石墙、雕花门楣与拱形窗" }
+    ],
+    "palette": { "accent": "#B5432E", "colors": ["#E6D6BB", "#A78C68", "#6E8B7E"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["FORN DE PA", "GRANJA", "LLIBRERIA"],
+    "details": ["波浪形石立面", "马赛克拼贴墙面", "铁艺花朵阳台", "八角形街角楼", "悬铃木林荫道"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia", "https://en.wikipedia.org/wiki/Eixample", "https://www.sagradafamilia.org/en/"]
+  },
+  {
+    "slug": "brussels",
+    "cn": "布鲁塞尔",
+    "en": "BRUSSELS",
+    "country": "比利时",
+    "group": "europe",
+    "landmark": { "name": "原子球塔", "en": "Atomium", "type": "atomium", "note": "九颗银球组成放大的铁晶体，球体间以管道相连" },
+    "scene": { "composition": "street", "street": "大广场周边与圣于贝尔长廊", "water": "none", "hills": "none", "trees": "山毛榉", "weather": "多云微阴", "styles": ["artNouveau", "baroque", "artDeco"] },
+    "signatureBuildings": [
+      { "name": "新艺术联排住宅", "style": "artNouveau", "why": "曲线铁艺、彩色玻璃与流动石线脚" },
+      { "name": "大广场巴洛克行会楼", "style": "baroque", "why": "镀金山墙、繁复雕饰与窄高立面" },
+      { "name": "装饰艺术公寓", "style": "artDeco", "why": "几何线条、阶梯式体量与深色木窗" }
+    ],
+    "palette": { "accent": "#A98246", "colors": ["#D9C8AE", "#8D7B66", "#5C5A55"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BOULANGERIE", "BRASSERIE", "CHOCOLATERIE"],
+    "details": ["镀金山墙雕饰", "新艺术彩色玻璃", "鹅卵石广场地面", "啤酒馆遮阳棚", "街角漫画墙壁画"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Atomium", "https://en.wikipedia.org/wiki/Grand-Place", "https://www.visit.brussels/en/visitors"]
+  },
+  {
+    "slug": "copenhagen",
+    "cn": "哥本哈根",
+    "en": "COPENHAGEN",
+    "country": "丹麦",
+    "group": "europe",
+    "landmark": { "name": "新港", "en": "Nyhavn", "type": "nyhavn", "note": "运河两岸彩色联排屋，木船桅杆与倒影" },
+    "scene": { "composition": "canal", "street": "新港运河两岸与码头街", "water": "canal", "hills": "none", "trees": "椴树", "weather": "多云微风", "styles": ["redRoof", "stucco", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "彩色联排屋", "style": "redRoof", "why": "明快灰泥色、红瓦坡顶与小格窗" },
+      { "name": "新古典灰泥公寓", "style": "stucco", "why": "浅色抹灰、连续檐口与雕花窗楣" },
+      { "name": "北欧玻璃办公楼", "style": "modernGlass", "why": "简洁玻璃盒、浅色钢框与平屋顶" }
+    ],
+    "palette": { "accent": "#B24A3E", "colors": ["#E4D3B4", "#7C8C8E", "#9C5A46"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BAGERI", "BRYGHUS", "KØBMANDSBUTIK"],
+    "details": ["彩色灰泥外墙", "红色陶瓦坡顶", "木船桅杆林立", "运河石板码头", "小格窗白窗框"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Nyhavn", "https://en.wikipedia.org/wiki/Copenhagen", "https://www.visitcopenhagen.com/"]
+  },
+  {
+    "slug": "dublin",
+    "cn": "都柏林",
+    "en": "DUBLIN",
+    "country": "爱尔兰",
+    "group": "europe",
+    "landmark": { "name": "半便士桥", "en": "Ha'penny Bridge", "type": "hapennyBridge", "note": "白色铸铁拱桥横跨利菲河，弧形桥身与灯柱" },
+    "scene": { "composition": "street", "street": "利菲河畔码头与坦普尔酒吧区", "water": "river", "hills": "none", "trees": "悬铃木", "weather": "细雨初歇", "styles": ["georgian", "victorian", "stucco"] },
+    "signatureBuildings": [
+      { "name": "乔治式砖砌排屋", "style": "georgian", "why": "对称砖立面、扇形气窗与黑色铁栏" },
+      { "name": "维多利亚式酒馆门面", "style": "victorian", "why": "深色木饰、彩绘招牌与凸窗" },
+      { "name": "灰泥粉刷联排楼", "style": "stucco", "why": "浅色抹灰、弧形门廊与窄长窗" }
+    ],
+    "palette": { "accent": "#A0523F", "colors": ["#D8C6AC", "#6E7A6A", "#7A5A48"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["SIOPA", "LEABHARLANN", "TEACH TABHAIRNE"],
+    "details": ["红砖乔治式立面", "门顶扇形气窗", "黑色铁艺栏杆", "白色铸铁拱桥", "利菲河石岸墙"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Ha%27penny_Bridge", "https://en.wikipedia.org/wiki/River_Liffey", "https://www.visitdublin.com/"]
+  },
+  {
+    "slug": "frankfurt",
+    "cn": "法兰克福",
+    "en": "FRANKFURT",
+    "country": "德国",
+    "group": "europe",
+    "landmark": { "name": "法兰克福天际线", "en": "Frankfurt Skyline", "type": "frankfurtSkyline", "note": "玻璃银行塔群沿美因河岸耸立，塔冠参差" },
+    "scene": { "composition": "tower", "street": "美因河畔与罗马广场老城", "water": "river", "hills": "none", "trees": "梧桐", "weather": "晴间多云", "styles": ["grunderzeit", "modernGlass", "bauhaus"] },
+    "signatureBuildings": [
+      { "name": "奠基时代公寓", "style": "grunderzeit", "why": "灰泥立面、凸窗与高大层高" },
+      { "name": "玻璃银行塔", "style": "modernGlass", "why": "玻璃幕墙、锥形塔冠与铝框" },
+      { "name": "新法兰克福住宅", "style": "bauhaus", "why": "白色墙面、平屋顶与连续窗带" }
+    ],
+    "palette": { "accent": "#3F6E8C", "colors": ["#D5D0C4", "#8B939A", "#7A5B4C"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BÄCKEREI", "APOTHEKE", "BRAUHAUS"],
+    "details": ["玻璃幕墙反光", "罗马广场山墙", "美因河铁桥栏", "红色砂岩教堂", "有轨电车轨道"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Frankfurt", "https://en.wikipedia.org/wiki/R%C3%B6mer", "https://www.frankfurt-tourismus.de/en"]
+  },
+  {
+    "slug": "geneva",
+    "cn": "日内瓦",
+    "en": "GENEVA",
+    "country": "瑞士",
+    "group": "europe",
+    "landmark": { "name": "大喷泉", "en": "Jet d'Eau", "type": "jetDEau", "note": "湖面百米水柱喷薄而起，白色水雾散入晴空" },
+    "scene": { "composition": "coast", "street": "日内瓦湖滨大道与老城石板巷", "water": "lake", "hills": "hill", "trees": "悬铃木", "weather": "晴朗微风", "styles": ["haussmann", "artNouveau", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "湖滨奥斯曼式公寓", "style": "haussmann", "why": "浅色石材、铁艺阳台与弧形转角" },
+      { "name": "新艺术风格别墅", "style": "artNouveau", "why": "曲线木饰、彩色玻璃与花饰檐口" },
+      { "name": "国际组织玻璃楼", "style": "modernGlass", "why": "长条玻璃幕墙、遮阳百叶与旗杆" }
+    ],
+    "palette": { "accent": "#4A6B84", "colors": ["#E0D8C8", "#8FA3A8", "#6E7F8C"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["BOULANGERIE", "HORLOGERIE", "CAFÉ DU LAC"],
+    "details": ["湖面白色水柱", "铁艺阳台栏杆", "浅色石材立面", "老城石板坡道", "钟表店玻璃橱窗"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Jet_d%27Eau", "https://en.wikipedia.org/wiki/Geneva", "https://www.geneve.com/en"]
+  },
+  {
+    "slug": "istanbul",
+    "cn": "伊斯坦布尔",
+    "en": "ISTANBUL",
+    "country": "土耳其",
+    "group": "europe",
+    "landmark": { "name": "圣索菲亚大教堂", "en": "Hagia Sophia", "type": "hagiaSophia", "note": "巨大穹顶与四座宣礼塔并立，粉红石墙映着海光" },
+    "scene": { "composition": "street", "street": "苏丹艾哈迈德老城街巷", "water": "sea", "hills": "hill", "trees": "悬铃木、柏树", "weather": "明亮薄雾", "styles": ["ottoman", "artNouveau", "modernGlass"] },
+    "signatureBuildings": [
+      { "name": "奥斯曼木造宅邸", "style": "ottoman", "why": "出挑木阳台、灰泥填缝与低矮红瓦檐" },
+      { "name": "佩拉新艺术公寓", "style": "artNouveau", "why": "曲线铁艺、雕花石立面与拱窗" },
+      { "name": "博斯普鲁斯玻璃酒店", "style": "modernGlass", "why": "玻璃幕墙、细柱与海景露台" }
+    ],
+    "palette": { "accent": "#A8463C", "colors": ["#E2D2B6", "#5E8C8A", "#8A5A48"], "paper": "#F6F1E7", "ink": "#1D1C1A" },
+    "signs": ["FIRIN", "KAHVE", "LOKANTA"],
+    "details": ["巨大圆顶轮廓", "四座细长宣礼塔", "出挑木制阳台", "彩色玻璃吊灯", "渡轮与海鸥群"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/Hagia_Sophia", "https://en.wikipedia.org/wiki/Hippodrome_of_Constantinople", "https://www.goturkiye.com/"]
+  }
+]

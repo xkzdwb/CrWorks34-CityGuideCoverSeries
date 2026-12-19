@@ -1,0 +1,772 @@
+[
+  {
+    "slug": "san-francisco",
+    "cn": "旧金山",
+    "en": "SAN FRANCISCO",
+    "country": "美国",
+    "group": "northAmerica",
+    "landmark": {
+      "name": "金门大桥",
+      "en": "Golden Gate Bridge",
+      "type": "goldenGate",
+      "note": "朱红悬索桥跨越金门海峡"
+    },
+    "scene": {
+      "composition": "hill",
+      "street": "陡坡联排住宅与海湾",
+      "water": "sea",
+      "hills": "hill",
+      "trees": "桉树与柏树",
+      "weather": "海雾转晴",
+      "styles": [
+        "victorian",
+        "stucco",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "旧金山维多利亚排屋",
+        "style": "victorian",
+        "why": "凸窗、彩色外墙、装饰檐口"
+      },
+      {
+        "name": "教会区灰泥公寓",
+        "style": "stucco",
+        "why": "浅色灰泥、平顶、消防梯"
+      },
+      {
+        "name": "金融区玻璃塔楼",
+        "style": "modernGlass",
+        "why": "整面玻璃幕墙、退台轮廓、街角塔楼"
+      }
+    ],
+    "palette": {
+      "accent": "#B54A3F",
+      "colors": [
+        "#E4D8C4",
+        "#8AA0A4",
+        "#C7A46D"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "CITY LIGHTS",
+      "TARTINE",
+      "BOOKS & CO"
+    ],
+    "details": [
+      "有轨电车叮当驶过",
+      "陡坡街道斜坡停车",
+      "海雾漫过金门湾",
+      "维多利亚凸窗",
+      "金门大桥朱红钢索"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+      "https://www.goldengate.org/",
+      "https://en.wikipedia.org/wiki/San_Francisco"
+    ]
+  },
+  {
+    "slug": "chicago",
+    "cn": "芝加哥",
+    "en": "CHICAGO",
+    "country": "美国",
+    "group": "northAmerica",
+    "landmark": {
+      "name": "威利斯大厦",
+      "en": "Willis Tower",
+      "type": "willisTower",
+      "note": "黑色玻璃束筒塔楼，顶部双天线"
+    },
+    "scene": {
+      "composition": "tower",
+      "street": "卢普区高架铁路下的街谷",
+      "water": "river",
+      "hills": "none",
+      "trees": "悬铃木与橡树",
+      "weather": "晴冷多风",
+      "styles": [
+        "chicagoSchool",
+        "castIron",
+        "artDeco"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "芝加哥学派钢框架塔楼",
+        "style": "chicagoSchool",
+        "why": "密集钢构框架、横向宽窗、立面三段式"
+      },
+      {
+        "name": "卢普区铸铁商业楼",
+        "style": "castIron",
+        "why": "预铸铸铁柱、大玻璃橱窗、檐口线脚"
+      },
+      {
+        "name": "商品市场装饰艺术大楼",
+        "style": "artDeco",
+        "why": "石材立面、垂直线条、塔冠装饰"
+      }
+    ],
+    "palette": {
+      "accent": "#37505C",
+      "colors": [
+        "#D6CEC0",
+        "#8FA2A6",
+        "#8A5B45"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "GARRETT POPCORN",
+      "LOU MALNATI'S",
+      "THE SECOND CITY"
+    ],
+    "details": [
+      "高架铁路钢柱",
+      "芝加哥河铁桥",
+      "深盘披萨店招",
+      "黑钢框架高楼",
+      "湖滨防风路灯"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Willis_Tower",
+      "https://en.wikipedia.org/wiki/Chicago_Loop",
+      "https://www.willistower.com/"
+    ]
+  },
+  {
+    "slug": "los-angeles",
+    "cn": "洛杉矶",
+    "en": "LOS ANGELES",
+    "country": "美国",
+    "group": "northAmerica",
+    "landmark": {
+      "name": "好莱坞标志",
+      "en": "Hollywood Sign",
+      "type": "hollywoodSign",
+      "note": "白色钢制字母沿山坡排开"
+    },
+    "scene": {
+      "composition": "hill",
+      "street": "日落大道棕榈街",
+      "water": "sea",
+      "hills": "hill",
+      "trees": "棕榈与桉树",
+      "weather": "晴暖薄霾",
+      "styles": [
+        "mission",
+        "artDeco",
+        "midcentury"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "好莱坞艺术装饰影院",
+        "style": "artDeco",
+        "why": "塔楼式门脸、霓虹灯带、几何浮雕"
+      },
+      {
+        "name": "西班牙传教风格别墅",
+        "style": "mission",
+        "why": "白灰泥墙、红瓦坡顶、连续拱廊"
+      },
+      {
+        "name": "世纪中叶现代住宅",
+        "style": "midcentury",
+        "why": "低矮平屋顶、落地玻璃、泳池庭院"
+      }
+    ],
+    "palette": {
+      "accent": "#C2633E",
+      "colors": [
+        "#E9D3B2",
+        "#88A07C",
+        "#7E97A8"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "HOLLYWOOD BOWL",
+      "MUSSO & FRANK",
+      "PHILIPPE THE ORIGINAL"
+    ],
+    "details": [
+      "棕榈树高过屋顶",
+      "日落大道霓虹",
+      "粉墙红瓦别墅",
+      "泳池边的躺椅",
+      "山坡白色字母"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Hollywood_Sign",
+      "https://en.wikipedia.org/wiki/Sunset_Boulevard",
+      "https://www.hollywoodbowl.com/"
+    ]
+  },
+  {
+    "slug": "mexico-city",
+    "cn": "墨西哥城",
+    "en": "MEXICO CITY",
+    "country": "墨西哥",
+    "group": "latinAmerica",
+    "landmark": {
+      "name": "美术宫",
+      "en": "Palacio de Bellas Artes",
+      "type": "bellasArtes",
+      "note": "白色大理石宫殿，橘色穹顶与钢骨玻璃顶"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "历史中心马德罗大街",
+      "water": "none",
+      "hills": "hill",
+      "trees": "蓝花楹与柏树",
+      "weather": "高原午后阵雨",
+      "styles": [
+        "baroque",
+        "artNouveau",
+        "colonial"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "大教堂巴洛克立面",
+        "style": "baroque",
+        "why": "双钟楼、石雕立面、厚重檐口"
+      },
+      {
+        "name": "美术宫新艺术穹顶",
+        "style": "artNouveau",
+        "why": "钢骨玻璃穹顶、大理石立面、花卉曲线"
+      },
+      {
+        "name": "历史中心殖民宅邸",
+        "style": "colonial",
+        "why": "石砌门廊、铁艺窗栅、内院天井"
+      }
+    ],
+    "palette": {
+      "accent": "#B84E3B",
+      "colors": [
+        "#E6CDA9",
+        "#7F8B68",
+        "#82688B"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "PASTELERÍA IDEAL",
+      "CAFÉ DE TACUBA",
+      "LA CASA DE LOS AZULEJOS"
+    ],
+    "details": [
+      "蓝花楹遮住街角",
+      "彩瓷墙裙与铁窗",
+      "石雕教堂立面",
+      "街头玉米饼摊",
+      "美术宫橘色穹顶"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Palacio_de_Bellas_Artes",
+      "https://en.wikipedia.org/wiki/Historic_center_of_Mexico_City",
+      "https://www.bellasartes.gob.mx/"
+    ]
+  },
+  {
+    "slug": "miami",
+    "cn": "迈阿密",
+    "en": "MIAMI",
+    "country": "美国",
+    "group": "northAmerica",
+    "landmark": {
+      "name": "装饰艺术酒店群",
+      "en": "Art Deco Hotels of Ocean Drive",
+      "type": "artDecoHotels",
+      "note": "海洋大道粉彩色装饰艺术酒店群，霓虹招牌"
+    },
+    "scene": {
+      "composition": "coast",
+      "street": "海洋大道粉彩酒店街",
+      "water": "sea",
+      "hills": "none",
+      "trees": "棕榈与榕树",
+      "weather": "晴热海风",
+      "styles": [
+        "artDeco",
+        "tropicalModern",
+        "midcentury"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "海洋大道装饰艺术酒店",
+        "style": "artDeco",
+        "why": "粉彩色立面、圆角转角、霓虹灯带与鳍状装饰"
+      },
+      {
+        "name": "南滩热带现代公寓",
+        "style": "tropicalModern",
+        "why": "白色悬挑阳台、遮阳百叶、棕榈庭院"
+      },
+      {
+        "name": "迈阿密现代主义汽车旅馆",
+        "style": "midcentury",
+        "why": "低层平顶、斜檐口、泳池招牌"
+      }
+    ],
+    "palette": {
+      "accent": "#D9706B",
+      "colors": [
+        "#F1DCD0",
+        "#91C3B7",
+        "#71A1B7"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "JOE'S STONE CRAB",
+      "COLONY HOTEL",
+      "11TH STREET DINER"
+    ],
+    "details": [
+      "粉彩酒店外墙",
+      "霓虹灯管招牌",
+      "圆角装饰窗与鳍墙",
+      "棕榈树影落白墙",
+      "救生员彩绘小屋"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Ocean_Drive",
+      "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+      "https://www.miamibeachfl.gov/"
+    ]
+  },
+  {
+    "slug": "toronto",
+    "cn": "多伦多",
+    "en": "TORONTO",
+    "country": "加拿大",
+    "group": "northAmerica",
+    "landmark": {
+      "name": "加拿大国家电视塔",
+      "en": "CN Tower",
+      "type": "cnTower",
+      "note": "灰色混凝土针塔，圆盘观景台与顶部天线"
+    },
+    "scene": {
+      "composition": "tower",
+      "street": "皇后西街红砖排屋",
+      "water": "lake",
+      "hills": "none",
+      "trees": "枫树与悬铃木",
+      "weather": "晴冷",
+      "styles": [
+        "victorian",
+        "georgian",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "维多利亚湾窗排屋",
+        "style": "victorian",
+        "why": "红砖立面、尖顶凸窗、窄面宽"
+      },
+      {
+        "name": "乔治式红砖宅邸",
+        "style": "georgian",
+        "why": "对称窗格、砖砌门楣、白色门廊"
+      },
+      {
+        "name": "湖滨玻璃公寓塔",
+        "style": "modernGlass",
+        "why": "整面玻璃幕墙、悬挑阳台、湖景视野"
+      }
+    ],
+    "palette": {
+      "accent": "#9A4B3F",
+      "colors": [
+        "#D9D2C6",
+        "#7F929B",
+        "#A9B29C"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "ST. LAWRENCE MARKET",
+      "CAFÉ POLONEZ",
+      "HONEST ED'S"
+    ],
+    "details": [
+      "红砖维多利亚排屋",
+      "街角热狗餐车",
+      "枫叶旗挂窗边",
+      "湖面白色渡轮",
+      "玻璃公寓塔楼"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/CN_Tower",
+      "https://en.wikipedia.org/wiki/Queen_Street_West",
+      "https://www.cntower.ca/"
+    ]
+  },
+  {
+    "slug": "sao-paulo",
+    "cn": "圣保罗",
+    "en": "SÃO PAULO",
+    "country": "巴西",
+    "group": "latinAmerica",
+    "landmark": {
+      "name": "圣保罗艺术博物馆",
+      "en": "São Paulo Museum of Art (MASP)",
+      "type": "masp",
+      "note": "红色混凝土柱托起玻璃盒子，悬空于保利斯塔大道"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "保利斯塔大道街谷",
+      "water": "none",
+      "hills": "hill",
+      "trees": "巴西紫薇与棕榈",
+      "weather": "午后阵雨",
+      "styles": [
+        "paulista",
+        "artDeco",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "保利斯塔学派悬挑博物馆",
+        "style": "paulista",
+        "why": "红色清水混凝土柱、玻璃幕墙、悬空体量"
+      },
+      {
+        "name": "市中心装饰艺术高楼",
+        "style": "artDeco",
+        "why": "退台塔身、石材线脚、顶部装饰"
+      },
+      {
+        "name": "保利斯塔玻璃办公楼",
+        "style": "modernGlass",
+        "why": "整面玻璃、深挑檐、街角开放广场"
+      }
+    ],
+    "palette": {
+      "accent": "#A64B3C",
+      "colors": [
+        "#D2CEC4",
+        "#8A8F86",
+        "#C9A64C"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "PADARIA SANTA EFIGÊNIA",
+      "LIVRARIA CULTURA",
+      "MOCOTÓ"
+    ],
+    "details": [
+      "红色混凝土柱廊",
+      "玻璃幕墙高楼",
+      "黄色巴西紫薇",
+      "街角咖啡小摊",
+      "涂鸦卷帘门面"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Museum_of_Art",
+      "https://en.wikipedia.org/wiki/Avenida_Paulista",
+      "https://masp.org.br/"
+    ]
+  },
+  {
+    "slug": "melbourne",
+    "cn": "墨尔本",
+    "en": "MELBOURNE",
+    "country": "澳大利亚",
+    "group": "oceania",
+    "landmark": {
+      "name": "弗林德斯街车站",
+      "en": "Flinders Street Railway Station",
+      "type": "flindersStreet",
+      "note": "奶油黄立面，绿色穹顶，钟楼与拱廊"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "弗林德斯街电车轨道旁",
+      "water": "river",
+      "hills": "none",
+      "trees": "梧桐与榆树",
+      "weather": "多云转晴",
+      "styles": [
+        "melbourneTerrace",
+        "castIron",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "墨尔本排屋",
+        "style": "melbourneTerrace",
+        "why": "铁艺花边阳台、单层或双层、窄面宽"
+      },
+      {
+        "name": "布洛克拱廊铸铁立面",
+        "style": "castIron",
+        "why": "铸铁柱廊、玻璃顶棚、马赛克地砖"
+      },
+      {
+        "name": "柯林斯街玻璃写字楼",
+        "style": "modernGlass",
+        "why": "玻璃幕墙、骑楼式底层、街角塔楼"
+      }
+    ],
+    "palette": {
+      "accent": "#8A4F3C",
+      "colors": [
+        "#DDD4C1",
+        "#7C8B7B",
+        "#8E9AA0"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "HOPETOUN TEA ROOMS",
+      "QUEEN VICTORIA MARKET",
+      "BRUNETTI'S"
+    ],
+    "details": [
+      "铁艺花边阳台",
+      "绿色电车轨道",
+      "车站绿色圆顶钟楼",
+      "巷弄彩色涂鸦墙",
+      "街边咖啡小桌"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Flinders_Street_railway_station",
+      "https://en.wikipedia.org/wiki/Melbourne",
+      "https://www.melbourne.vic.gov.au/"
+    ]
+  },
+  {
+    "slug": "sydney",
+    "cn": "悉尼",
+    "en": "SYDNEY",
+    "country": "澳大利亚",
+    "group": "oceania",
+    "landmark": {
+      "name": "悉尼歌剧院",
+      "en": "Sydney Opera House",
+      "type": "sydneyOpera",
+      "note": "白色帆形壳体屋顶，面向海港"
+    },
+    "scene": {
+      "composition": "coast",
+      "street": "环形码头海滨步道",
+      "water": "sea",
+      "hills": "hill",
+      "trees": "桉树与无花果",
+      "weather": "晴间多云",
+      "styles": [
+        "sydneySandstone",
+        "artDeco",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "悉尼砂岩排屋",
+        "style": "sydneySandstone",
+        "why": "蜜色砂岩墙、铁艺阳台、窄门廊"
+      },
+      {
+        "name": "波茨点装饰艺术公寓",
+        "style": "artDeco",
+        "why": "弧形转角、砖砌线条、彩色窗框"
+      },
+      {
+        "name": "海港玻璃塔楼",
+        "style": "modernGlass",
+        "why": "弧形玻璃幕墙、海景阳台"
+      }
+    ],
+    "palette": {
+      "accent": "#4E7180",
+      "colors": [
+        "#E3D3AE",
+        "#86A8AD",
+        "#6E8B74"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "HARRY'S CAFE DE WHEELS",
+      "PADDY'S MARKETS",
+      "THE LORD NELSON"
+    ],
+    "details": [
+      "白色帆形屋顶",
+      "海港绿黄渡轮",
+      "砂岩排屋门廊",
+      "铁艺阳台栏杆",
+      "无花果树浓荫"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+      "https://en.wikipedia.org/wiki/The_Rocks,_Sydney",
+      "https://www.sydneyoperahouse.com/"
+    ]
+  },
+  {
+    "slug": "nairobi",
+    "cn": "内罗毕",
+    "en": "NAIROBI",
+    "country": "肯尼亚",
+    "group": "africa",
+    "landmark": {
+      "name": "肯雅塔国际会议中心",
+      "en": "Kenyatta International Convention Centre",
+      "type": "kicc",
+      "note": "圆柱塔楼顶着圆盘，裙楼环绕"
+    },
+    "scene": {
+      "composition": "tower",
+      "street": "肯雅塔大道与乌胡鲁公园",
+      "water": "none",
+      "hills": "hill",
+      "trees": "蓝花楹与金合欢",
+      "weather": "旱季晴云",
+      "styles": [
+        "tropicalModern",
+        "colonial",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "肯雅塔会议中心热带现代塔",
+        "style": "tropicalModern",
+        "why": "圆柱塔身、圆形会议厅、遮阳竖板"
+      },
+      {
+        "name": "殖民时期石砌拱廊",
+        "style": "colonial",
+        "why": "浅色石墙、连续拱廊、坡屋顶"
+      },
+      {
+        "name": "市中心玻璃办公楼",
+        "style": "modernGlass",
+        "why": "玻璃幕墙、遮阳格栅、裙楼商铺"
+      }
+    ],
+    "palette": {
+      "accent": "#B5643C",
+      "colors": [
+        "#E0C9A2",
+        "#8A9A6B",
+        "#9FB2BC"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "SAROVA STANLEY",
+      "JAVA HOUSE",
+      "MAMA OLIECH"
+    ],
+    "details": [
+      "圆柱塔顶圆盘",
+      "蓝花楹紫色花串",
+      "街边手编篮摊",
+      "金合欢平顶树冠",
+      "马赛格纹布披肩"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Kenyatta_International_Convention_Centre",
+      "https://en.wikipedia.org/wiki/Nairobi",
+      "https://www.kicc.co.ke/"
+    ]
+  },
+  {
+    "slug": "cape-town",
+    "cn": "开普敦",
+    "en": "CAPE TOWN",
+    "country": "南非",
+    "group": "africa",
+    "landmark": {
+      "name": "桌山",
+      "en": "Table Mountain",
+      "type": "tableMountain",
+      "note": "平顶砂岩山体，常覆云层如桌布"
+    },
+    "scene": {
+      "composition": "hill",
+      "street": "波卡普彩色山街",
+      "water": "sea",
+      "hills": "hill",
+      "trees": "开普橡树与芦荟",
+      "weather": "晴爽多风",
+      "styles": [
+        "capeDutch",
+        "georgian",
+        "modernGlass"
+      ]
+    },
+    "signatureBuildings": [
+      {
+        "name": "开普荷兰式山墙住宅",
+        "style": "capeDutch",
+        "why": "白灰墙、弧形山墙、茅草或瓦顶"
+      },
+      {
+        "name": "波卡普乔治式彩色排屋",
+        "style": "georgian",
+        "why": "平立面、对称窗、鲜艳粉刷外墙"
+      },
+      {
+        "name": "海滨玻璃公寓",
+        "style": "modernGlass",
+        "why": "玻璃幕墙、海景阳台、白色框架"
+      }
+    ],
+    "palette": {
+      "accent": "#C05A4B",
+      "colors": [
+        "#E8D6B8",
+        "#7FA3A8",
+        "#B58A9A"
+      ],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": [
+      "GOLD RESTAURANT",
+      "THE POT LUCK CLUB",
+      "V&A WATERFRONT"
+    ],
+    "details": [
+      "平顶桌山和云层",
+      "彩色房屋外墙",
+      "开普荷兰山墙",
+      "海港木制栈道",
+      "桌山旋转缆车"
+    ],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Table_Mountain",
+      "https://en.wikipedia.org/wiki/Bo-Kaap",
+      "https://www.tablemountain.net/"
+    ]
+  }
+]

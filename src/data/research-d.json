@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "seattle", "cn": "西雅图", "en": "SEATTLE", "country": "美国",
+    "landmark": {"name": "太空针塔", "en": "Space Needle", "type": "space-needle", "tiers": 1, "note": "白色三脚塔身，飞碟形观景台，细长天线"},
+    "scene": {"street": "派克市场拱廊与砖砌坡道", "water": "sea", "hills": "hill", "trees": "道格拉斯冷杉", "weather": "细雨"},
+    "palette": {"accent": "#3E6B5E", "colors": ["#7D9B94", "#C9B8A3", "#5B6770"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["派克市场鱼摊抛鱼", "星巴克首店双尾海妖招牌", "派克市场口香糖墙", "雷尼尔雪山雪顶", "普吉特湾渡轮", "撑伞的雨衣行人", "先锋广场图腾柱", "手捧咖啡的路人"],
+    "signs": ["PIKE PLACE", "BEECHER'S", "LE PANIER"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Space_Needle", "https://www.spaceneedle.com/"],
+    "composition": "太空针从派克市场屋顶间升起"
+  },
+  {
+    "slug": "venice", "cn": "威尼斯", "en": "VENICE", "country": "意大利",
+    "landmark": {"name": "圣马可钟楼", "en": "St Mark's Campanile", "type": "campanile", "tiers": 1, "note": "红砖方塔身，白色钟室，绿色锥顶金天使"},
+    "scene": {"street": "运河畔坎皮耶罗小广场", "water": "canal", "hills": "none", "trees": "意大利柏", "weather": "薄雾"},
+    "palette": {"accent": "#9C5A45", "colors": ["#C98F6B", "#6E8B8E", "#D9C7A8"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["贡多拉船夫条纹衫", "里亚托桥木桩", "涨潮木栈道", "穆拉诺玻璃吊灯", "面具店橱窗", "花神咖啡馆座椅", "巷中晾衣绳", "圣马可广场鸽群"],
+    "signs": ["FLORIAN", "HARRY'S", "RIALTO"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/St_Mark%27s_Campanile", "https://www.basilicasanmarco.it/en/"],
+    "composition": "钟楼从运河对岸屋顶探出"
+  },
+  {
+    "slug": "vatican", "cn": "梵蒂冈", "en": "VATICAN", "country": "梵蒂冈",
+    "landmark": {"name": "圣彼得大教堂穹顶", "en": "St. Peter's Basilica Dome", "type": "st-peters-dome", "tiers": 1, "note": "灰色铅皮肋拱穹顶，鼓座柱廊，顶立十字架"},
+    "scene": {"street": "圣彼得广场柱廊与石阶", "water": "none", "hills": "none", "trees": "意大利石松", "weather": "晴"},
+    "palette": {"accent": "#B08D3F", "colors": ["#D8C9A3", "#8C8478", "#6E7C8C"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["瑞士卫队蓝黄红制服", "四排柱廊圆弧", "松果喷泉与方尖碑", "修女与朝圣者", "念珠明信片小摊", "黄色梵蒂冈邮筒", "石松伞形树冠", "教堂台阶上的鸽子"],
+    "signs": ["FARMACIA", "POSTE", "MUSEI"],
+    "reference_urls": ["https://en.wikipedia.org/wiki/St._Peter%27s_Basilica", "https://www.vaticanstate.va/en/"],
+    "composition": "穹顶从广场柱廊后升起"
+  },
+  {
+    "slug": "seoul", "cn": "首尔", "en": "SEOUL", "country": "韩国",
+    "landmark": {"name": "光化门", "en": "Gwanghwamun Gate", "type": "gwanghwamun", "tiers": 1, "note": "石基三拱门，重檐歇山顶，丹青彩画"},
+    "scene": {"street": "北村韩屋村石墙窄巷", "water": "none", "hills": "mountain", "trees": "银杏", "weather": "晴"},
+    "palette": {"accent": "#3F6B5A", "colors": ["#B45A45", "#D8C9A6", "#6E7F8C"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["北村韩屋青瓦屋顶", "韩屋木格窗与石墙", "光化门守门将换岗", "穿韩服的游客", "街边辣炒年糕摊", "银杏落叶铺地", "景福宫丹青红柱", "远处南山首尔塔"],
+    "signs": ["한복", "서점", "찻집"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Gwanghwamun", "https://english.visitkorea.or.kr/svc/main/index.do"],
+    "composition": "光化门从韩屋瓦顶后露出"
+  },
+  {
+    "slug": "tokyo", "cn": "东京", "en": "TOKYO", "country": "日本",
+    "landmark": {"name": "东京塔", "en": "Tokyo Tower", "type": "tokyo-tower", "tiers": 1, "note": "橙白相间钢桁架，两层观景台，细长天线"},
+    "scene": {"street": "谷中银座商店街拱廊", "water": "none", "hills": "hill", "trees": "银杏", "weather": "晴"},
+    "palette": {"accent": "#B85C38", "colors": ["#E0D6C2", "#7A8B8C", "#C9A46A"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["谷中银座红灯笼拱廊", "路边自动贩卖机", "拉面店暖帘", "东京塔橙白条纹", "买菜老人的自行车", "和果子店橱窗", "电线杆与交错电线", "屋檐下招财猫"],
+    "signs": ["ラーメン", "喫茶店", "本屋"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Tokyo_Tower", "https://en.tokyotower.co.jp/"],
+    "composition": "东京塔从商店街屋檐后露出"
+  }
+]

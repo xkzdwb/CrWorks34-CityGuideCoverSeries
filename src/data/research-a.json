@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "ningbo", "cn": "宁波", "en": "NINGBO", "country": "中国",
+    "landmark": {"name": "天封塔", "en": "Tianfeng Pagoda", "type": "hexagonal-pagoda", "tiers": 7, "note": "六角七层，砖木楼阁式，黄墙灰瓦，檐角起翘"},
+    "scene": {"street": "月湖西岸老墙门巷", "water": "lake", "hills": "none", "trees": "香樟、桂花", "weather": "薄雾"},
+    "palette": {"accent": "#8A5A48", "colors": ["#C9B99D", "#8B948C", "#A0705A"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["马头墙", "石库门门楣", "河埠头石阶", "乌篷船", "晾衣竹竿", "青砖墙门", "木格花窗", "桂花树"],
+    "signs": ["缸鸭狗", "状元楼", "楼茂记"],
+    "reference_urls": ["https://www.travelchinaguide.com/attraction/zhejiang/ningbo/tianfeng-pagoda.htm", "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%B0%81%E5%A1%94"],
+    "composition": "塔身从马头墙与香樟间升起"
+  },
+  {
+    "slug": "hangzhou", "cn": "杭州", "en": "HANGZHOU", "country": "中国",
+    "landmark": {"name": "雷峰塔", "en": "Leifeng Pagoda", "type": "octagonal-pagoda", "tiers": 5, "note": "八角五层，檐角上翘，铜瓦赭黄，塔刹鎏金"},
+    "scene": {"street": "西湖边南山路老街", "water": "lake", "hills": "hill", "trees": "香樟、垂柳", "weather": "薄雾"},
+    "palette": {"accent": "#6E8B77", "colors": ["#C9C8B4", "#91A6A3", "#B0816A"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["粉墙黛瓦", "木格花窗", "青石板路", "西湖手划船", "垂柳拂水", "荷叶", "油纸伞", "龙井茶篓"],
+    "signs": ["知味观", "楼外楼", "王星记"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Leifeng_Pagoda_DJI_0593_(2).jpg", "https://zh.wikipedia.org/wiki/%E9%9B%B7%E5%B3%B0%E5%A1%94"],
+    "composition": "塔从湖畔樟树与薄雾中露出"
+  },
+  {
+    "slug": "shanghai", "cn": "上海", "en": "SHANGHAI", "country": "中国",
+    "landmark": {"name": "东方明珠", "en": "Oriental Pearl Tower", "type": "orient-pearl-tower", "tiers": 3, "note": "三球串珠，三根斜撑立柱，银灰塔身"},
+    "scene": {"street": "虹口提篮桥老弄堂", "water": "river", "hills": "none", "trees": "法国梧桐", "weather": "晴"},
+    "palette": {"accent": "#4F6570", "colors": ["#C8BFB0", "#8A6F66", "#7D8B85"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["石库门门楣", "老虎窗", "红砖清水墙", "晾衣竹竿", "老式路灯", "黄鱼车", "木百叶窗", "弄堂口裁缝铺"],
+    "signs": ["王家沙", "沈大成", "老正兴"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Oriental_Pearl_Tower_in_Shanghai.jpg", "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%A1%94"],
+    "composition": "塔球从梧桐树梢与屋顶后升起"
+  },
+  {
+    "slug": "beijing", "cn": "北京", "en": "BEIJING", "country": "中国",
+    "landmark": {"name": "北京鼓楼", "en": "Beijing Drum Tower", "type": "drum-tower", "tiers": 2, "note": "灰砖墩台，重檐歇山灰瓦顶，朱红立柱"},
+    "scene": {"street": "钟鼓楼下的胡同", "water": "none", "hills": "none", "trees": "国槐、枣树", "weather": "晴"},
+    "palette": {"accent": "#9A4B3C", "colors": ["#C7B79B", "#8B8B83", "#726B61"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["灰砖门楼", "门墩", "鸽笼", "二八自行车", "糖葫芦", "红漆院门", "蜂窝煤", "晾白菜"],
+    "signs": ["姚记炒肝", "爆肚冯", "稻香村"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Beijing_Drum_Tower.jpg", "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%BC%93%E6%A5%BC"],
+    "composition": "鼓楼从槐树与灰瓦屋脊间露出"
+  },
+  {
+    "slug": "guangzhou", "cn": "广州", "en": "GUANGZHOU", "country": "中国",
+    "landmark": {"name": "广州塔", "en": "Canton Tower", "type": "canton-tower", "tiers": 5, "note": "双曲面扭转格栅，中部细腰，银灰"},
+    "scene": {"street": "恩宁路骑楼老街", "water": "river", "hills": "none", "trees": "榕树、木棉", "weather": "细雨"},
+    "palette": {"accent": "#B05A42", "colors": ["#CBBFA4", "#8F9C89", "#7C5A46"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["骑楼廊柱", "满洲窗", "趟栊门", "榕树气根", "凉茶铺", "鸟笼", "花砖地", "竹升面担"],
+    "signs": ["陶陶居", "莲香楼", "陈添记"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Canton_Tower_20220626_(cropped_2).jpg", "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B7%9E%E5%A1%94"],
+    "composition": "细腰塔身从骑楼与榕树间露出"
+  },
+  {
+    "slug": "shenzhen", "cn": "深圳", "en": "SHENZHEN", "country": "中国",
+    "landmark": {"name": "平安金融中心", "en": "Ping An Finance Centre", "type": "pingan-tower", "tiers": 118, "note": "118层，方形塔身向上收分，棱角切面，银灰"},
+    "scene": {"street": "白石洲城中村窄巷", "water": "none", "hills": "hill", "trees": "榕树、荔枝", "weather": "晴"},
+    "palette": {"accent": "#A25162", "colors": ["#C8C0AD", "#8E9289", "#6F6B63"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["握手楼", "防盗网", "空调外机", "晾衣杆", "士多店", "肠粉摊", "电动车", "祠堂门楼"],
+    "signs": ["肠粉店", "糖水铺", "士多店"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Pingan_International_Finance_Center2020.jpg", "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83"],
+    "composition": "塔尖从握手楼与榕树后升起"
+  }
+]

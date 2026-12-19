@@ -1,0 +1,417 @@
+[
+  {
+    "slug": "lisbon",
+    "cn": "里斯本",
+    "en": "LISBON",
+    "country": "葡萄牙",
+    "group": "europe",
+    "landmark": {
+      "name": "贝伦塔",
+      "en": "Belém Tower",
+      "type": "belemTower",
+      "note": "曼努埃尔式石塔，临特茹河"
+    },
+    "scene": {
+      "composition": "hill",
+      "street": "阿尔法玛坡道与电车轨道",
+      "water": "river",
+      "hills": "hill",
+      "trees": "蓝花楹与橄榄树",
+      "weather": "明亮干燥",
+      "styles": ["pombaline", "baroque", "artNouveau"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "庞巴尔式排屋",
+        "style": "pombaline",
+        "why": "整齐窗格、瓷砖贴面、底层拱廊商铺"
+      },
+      {
+        "name": "巴洛克教堂立面",
+        "style": "baroque",
+        "why": "卷涡山花、石雕门廊、双塔钟楼"
+      },
+      {
+        "name": "新艺术风格住宅",
+        "style": "artNouveau",
+        "why": "花饰窗框、曲线阳台、彩瓷立面"
+      }
+    ],
+    "palette": {
+      "accent": "#C06A3E",
+      "colors": ["#E6D8BF", "#9DA9A0", "#C98B5A"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["PASTELARIA", "TABERNA", "MERCEARIA"],
+    "details": ["黄色二十八路电车", "蓝白瓷砖墙面", "陡坡石阶小巷", "窗外彩色晾衣绳", "法多吉他橱窗"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+      "https://www.visitlisboa.com/en",
+      "https://en.wikipedia.org/wiki/Lisbon"
+    ]
+  },
+  {
+    "slug": "madrid",
+    "cn": "马德里",
+    "en": "MADRID",
+    "country": "西班牙",
+    "group": "europe",
+    "landmark": {
+      "name": "阿尔卡拉门",
+      "en": "Puerta de Alcalá",
+      "type": "puertaAlcala",
+      "note": "新古典主义凯旋门，独立广场"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "格兰大道与马约尔广场街巷",
+      "water": "none",
+      "hills": "none",
+      "trees": "悬铃木与槐树",
+      "weather": "晴朗干热",
+      "styles": ["baroque", "stucco", "artDeco"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "格兰大道装饰艺术公寓",
+        "style": "artDeco",
+        "why": "流线型转角、竖向窗带、霓虹招牌"
+      },
+      {
+        "name": "马约尔广场拱廊排屋",
+        "style": "stucco",
+        "why": "连排拱廊、彩绘灰泥、木制阳台"
+      },
+      {
+        "name": "巴洛克石造府邸",
+        "style": "baroque",
+        "why": "石雕门廊、铁艺窗栏、厚重檐口"
+      }
+    ],
+    "palette": {
+      "accent": "#A93B2F",
+      "colors": ["#E7CFA4", "#C4794F", "#8A8F84"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["TABERNA", "JAMONERÍA", "CHURRERÍA"],
+    "details": ["红色双层观光巴士", "火腿切片橱窗", "街边露天咖啡座", "铸铁阳台栏杆", "油条店玻璃橱窗"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Puerta_de_Alcal%C3%A1",
+      "https://en.wikipedia.org/wiki/Madrid"
+    ]
+  },
+  {
+    "slug": "munich",
+    "cn": "慕尼黑",
+    "en": "MUNICH",
+    "country": "德国",
+    "group": "europe",
+    "landmark": {
+      "name": "圣母教堂",
+      "en": "Frauenkirche",
+      "type": "frauenkirche",
+      "note": "双洋葱顶红砖教堂，老城中心"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "玛利亚广场与老城步行街",
+      "water": "none",
+      "hills": "none",
+      "trees": "椴树与栗树",
+      "weather": "温和清爽",
+      "styles": ["altbau", "grunderzeit", "baroque"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "老城灰泥公寓",
+        "style": "altbau",
+        "why": "平直立面、竖向长窗、铁艺阳台"
+      },
+      {
+        "name": "格林德时代联排",
+        "style": "grunderzeit",
+        "why": "厚重檐口、对称窗列、浮雕装饰"
+      },
+      {
+        "name": "巴洛克教堂立面",
+        "style": "baroque",
+        "why": "卷草山花、洋葱顶、暖色灰泥"
+      }
+    ],
+    "palette": {
+      "accent": "#2E5E8C",
+      "colors": ["#DDE5EA", "#9FB3C0", "#C7A86A"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["BÄCKEREI", "WIRTSHAUS", "APOTHEKE"],
+    "details": ["蓝白菱形遮阳篷", "啤酒花园长条桌", "老式自行车靠墙", "教堂洋葱顶铜绿", "有轨电车架空线"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+      "https://www.muenchen.de/en",
+      "https://en.wikipedia.org/wiki/Munich"
+    ]
+  },
+  {
+    "slug": "prague",
+    "cn": "布拉格",
+    "en": "PRAGUE",
+    "country": "捷克",
+    "group": "europe",
+    "landmark": {
+      "name": "查理大桥",
+      "en": "Charles Bridge",
+      "type": "charlesBridge",
+      "note": "石造拱桥，两侧圣像与塔楼"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "老城石板巷与查理街",
+      "water": "river",
+      "hills": "hill",
+      "trees": "椴树与七叶树",
+      "weather": "温和湿润",
+      "styles": ["baroque", "artNouveau", "altbau"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "巴洛克宫殿公寓",
+        "style": "baroque",
+        "why": "厚重山花、雕塑门廊、拱形窗"
+      },
+      {
+        "name": "新艺术住宅楼",
+        "style": "artNouveau",
+        "why": "花叶浮雕、弧形窗楣、彩瓷装饰"
+      },
+      {
+        "name": "十九世纪公寓楼",
+        "style": "altbau",
+        "why": "高窗、灰泥线脚、底层拱廊"
+      }
+    ],
+    "palette": {
+      "accent": "#A63C2E",
+      "colors": ["#E7D5B8", "#C98A4B", "#6E8B7A"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["PIVNICE", "HOSPODA", "KNIHY"],
+    "details": ["红色有轨电车", "查理大桥石雕像", "老城石板小巷", "提线木偶橱窗", "天文钟金色指针"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Charles_Bridge",
+      "https://prague.eu/en/",
+      "https://en.wikipedia.org/wiki/Prague"
+    ]
+  },
+  {
+    "slug": "rome",
+    "cn": "罗马",
+    "en": "ROME",
+    "country": "意大利",
+    "group": "europe",
+    "landmark": {
+      "name": "罗马斗兽场",
+      "en": "Colosseum",
+      "type": "colosseum",
+      "note": "弗拉维圆形竞技场，拱券层叠"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "特拉斯提弗列石板巷",
+      "water": "river",
+      "hills": "hill",
+      "trees": "地中海松与柏树",
+      "weather": "阳光强烈",
+      "styles": ["palazzo", "baroque", "stucco"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "文艺复兴宫殿",
+        "style": "palazzo",
+        "why": "粗面石基座、整齐窗列、内院回廊"
+      },
+      {
+        "name": "巴洛克公寓楼",
+        "style": "baroque",
+        "why": "卷涡檐口、天使雕塑、弧形山花"
+      },
+      {
+        "name": "赭黄灰泥公寓",
+        "style": "stucco",
+        "why": "绿色百叶窗、铁艺阳台、褪色墙面"
+      }
+    ],
+    "palette": {
+      "accent": "#B5532F",
+      "colors": ["#E9C9A0", "#D98E5F", "#8C6D4F"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["TRATTORIA", "GELATERIA", "FARMACIA"],
+    "details": ["韦士柏小摩托", "赭黄色灰泥墙面", "绿色木百叶窗", "街角石雕喷泉", "窗外晾晒白床单"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Colosseum",
+      "https://www.turismoroma.it/en",
+      "https://en.wikipedia.org/wiki/Rome"
+    ]
+  },
+  {
+    "slug": "vienna",
+    "cn": "维也纳",
+    "en": "VIENNA",
+    "country": "奥地利",
+    "group": "europe",
+    "landmark": {
+      "name": "圣斯特凡大教堂",
+      "en": "St. Stephen's Cathedral",
+      "type": "stStephens",
+      "note": "彩色瓦顶哥特教堂，市中心"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "内城巷弄与环城大道",
+      "water": "none",
+      "hills": "none",
+      "trees": "栗树与悬铃木",
+      "weather": "温和干爽",
+      "styles": ["grunderzeit", "baroque", "artNouveau"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "环城大道公寓楼",
+        "style": "grunderzeit",
+        "why": "对称窗列、山花雕塑、纪念性檐口"
+      },
+      {
+        "name": "巴洛克宫邸",
+        "style": "baroque",
+        "why": "卷草山花、石雕门廊、米黄立面"
+      },
+      {
+        "name": "分离派住宅",
+        "style": "artNouveau",
+        "why": "几何花饰、金色细节、白色墙面"
+      }
+    ],
+    "palette": {
+      "accent": "#8A6D3B",
+      "colors": ["#E8DCC3", "#A8B09A", "#C9A227"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["KAFFEEHAUS", "KONDITOREI", "TRAFIK"],
+    "details": ["咖啡馆绿色遮阳篷", "老式有轨电车", "栗树白色花穗", "街角鲜花摊位", "莫扎特巧克力橱窗"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+      "https://www.wien.info/en",
+      "https://en.wikipedia.org/wiki/Vienna"
+    ]
+  },
+  {
+    "slug": "warsaw",
+    "cn": "华沙",
+    "en": "WARSAW",
+    "country": "波兰",
+    "group": "europe",
+    "landmark": {
+      "name": "文化科学宫",
+      "en": "Palace of Culture and Science",
+      "type": "palaceOfCulture",
+      "note": "斯大林式摩天楼，尖塔高耸"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "老城集市广场与皇家大道",
+      "water": "river",
+      "hills": "none",
+      "trees": "椴树与杨树",
+      "weather": "清冷多云",
+      "styles": ["stalinist", "altbau", "baroque"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "斯大林式公寓",
+        "style": "stalinist",
+        "why": "对称塔楼、古典柱式、纪念性体量"
+      },
+      {
+        "name": "十九世纪公寓楼",
+        "style": "altbau",
+        "why": "灰泥立面、高窗、底层商铺"
+      },
+      {
+        "name": "老城巴洛克排屋",
+        "style": "baroque",
+        "why": "彩色立面、陡坡屋顶、山墙"
+      }
+    ],
+    "palette": {
+      "accent": "#A63D40",
+      "colors": ["#D9CFC0", "#8E9AA0", "#B5654A"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["PIECZARNIA", "APTEKA", "KWIACIARNIA"],
+    "details": ["老城彩色排屋", "红白涂装电车", "肖邦音乐长椅", "波兰饺子招牌", "琥珀饰品橱窗"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
+      "https://go2warsaw.pl/en/",
+      "https://en.wikipedia.org/wiki/Warsaw"
+    ]
+  },
+  {
+    "slug": "zurich",
+    "cn": "苏黎世",
+    "en": "ZURICH",
+    "country": "瑞士",
+    "group": "europe",
+    "landmark": {
+      "name": "苏黎世大教堂",
+      "en": "Grossmünster",
+      "type": "grossmunster",
+      "note": "双塔罗曼式教堂，临利马特河"
+    },
+    "scene": {
+      "composition": "street",
+      "street": "利马特河畔老城巷",
+      "water": "river",
+      "hills": "hill",
+      "trees": "椴树与梧桐",
+      "weather": "清凉湿润",
+      "styles": ["altbau", "artNouveau", "modernGlass"]
+    },
+    "signatureBuildings": [
+      {
+        "name": "老城凸窗排屋",
+        "style": "altbau",
+        "why": "高耸凸窗、灰泥立面、陡坡屋顶"
+      },
+      {
+        "name": "新艺术公寓",
+        "style": "artNouveau",
+        "why": "花饰窗框、曲线阳台、彩色玻璃"
+      },
+      {
+        "name": "现代玻璃办公楼",
+        "style": "modernGlass",
+        "why": "简洁幕墙、钢框架、通透底层"
+      }
+    ],
+    "palette": {
+      "accent": "#3E6B8A",
+      "colors": ["#E4E0D5", "#9AA9A6", "#5C7A6B"],
+      "paper": "#F6F1E7",
+      "ink": "#1D1C1A"
+    },
+    "signs": ["BÄCKEREI", "CONDITOREI", "BUCHHANDLUNG"],
+    "details": ["利马特河天鹅", "彩色凸窗立面", "蓝色有轨电车", "巧克力店橱窗", "街角饮水喷泉"],
+    "reference_urls": [
+      "https://en.wikipedia.org/wiki/Grossm%C3%BCnster",
+      "https://www.zuerich.com/en",
+      "https://en.wikipedia.org/wiki/Zurich"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "nanchang", "cn": "南昌", "en": "NANCHANG", "country": "中国",
+    "landmark": {"name": "滕王阁", "en": "Tengwang Pavilion", "type": "tengwang-pavilion", "tiers": 3, "note": "九层重檐歇山，绿琉璃瓦，朱红柱，石砌台座"},
+    "scene": {"street": "万寿宫历史文化街区", "water": "river", "hills": "none", "trees": "香樟、垂柳", "weather": "薄雾"},
+    "palette": {"accent": "#6F8068", "colors": ["#A7B39A", "#C7B08D", "#8A6F5C"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["赣江渡轮", "瓦罐汤砂钵", "拌粉竹筐", "白糖糕摊", "瓷板画", "香樟树", "仿古宫灯", "江滩风筝"],
+    "signs": ["瓦罐汤", "拌粉", "白糖糕"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Tengwang_Pavilion", "http://www.cntwg.com/"],
+    "composition": "重檐从樟树梢与江雾间露出"
+  },
+  {
+    "slug": "chongqing", "cn": "重庆", "en": "CHONGQING", "country": "中国",
+    "landmark": {"name": "洪崖洞", "en": "Hongya Cave", "type": "hongyadong", "tiers": 3, "note": "十一层吊脚楼群，青瓦木栏，依崖叠落，灯暖黄"},
+    "scene": {"street": "山城巷吊脚楼老街", "water": "river", "hills": "hill", "trees": "黄桷树", "weather": "薄雾"},
+    "palette": {"accent": "#A65F4C", "colors": ["#C2A184", "#8B7A69", "#9FA894"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["吊脚楼木栏", "山城石梯坎", "黄桷树", "九宫格火锅", "轻轨穿楼", "棒棒军扁担", "盖碗茶", "长江索道"],
+    "signs": ["老火锅", "小面", "茶馆"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Hongyadong", "https://www.cq.gov.cn/zjcq/cycq/jplyxl/dsy/dsjp/202608/t20260826_15982330.html"],
+    "composition": "吊脚楼群自梯坎与黄桷树后层叠露出"
+  },
+  {
+    "slug": "chengdu", "cn": "成都", "en": "CHENGDU", "country": "中国",
+    "landmark": {"name": "望江楼", "en": "Wangjiang Pavilion", "type": "wangjiang-pavilion", "tiers": 3, "note": "四层木阁，上两层八角攒尖，青瓦朱柱，金宝顶"},
+    "scene": {"street": "玉林路老茶馆街巷", "water": "river", "hills": "none", "trees": "银杏、慈竹", "weather": "晴"},
+    "palette": {"accent": "#70855F", "colors": ["#A6B48C", "#D2C3A3", "#8C6F55"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["盖碗茶", "竹靠椅", "麻将桌", "蛋烘糕", "糖油果子", "川剧脸谱", "竹影", "采耳铜签"],
+    "signs": ["盖碗茶", "串串香", "钟水饺"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Wangjiang_Pavilion", "https://en.wikipedia.org/wiki/Wangjiang_Pavilion"],
+    "composition": "阁顶从竹林与银杏枝间挑出"
+  },
+  {
+    "slug": "dali", "cn": "大理", "en": "DALI", "country": "中国",
+    "landmark": {"name": "崇圣寺三塔", "en": "Three Pagodas of Chongsheng Temple", "type": "three-pagodas", "tiers": 3, "note": "千寻塔十六层方形密檐，白塔身，左右各一座十层小塔"},
+    "scene": {"street": "大理古城人民路", "water": "lake", "hills": "mountain", "trees": "大青树、垂柳", "weather": "晴"},
+    "palette": {"accent": "#6F8FA6", "colors": ["#C6D2D4", "#9FB1A6", "#B98E74"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["白族三坊照壁", "扎染布", "乳扇架", "喜洲粑粑", "马帮铃", "洱海木船", "大青树", "雕花木窗"],
+    "signs": ["扎染坊", "乳扇", "鲜花饼"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Three_Pagodas", "https://en.wikipedia.org/wiki/Three_Pagodas"],
+    "composition": "三塔从苍山薄雾与柳枝间立起"
+  },
+  {
+    "slug": "london", "cn": "伦敦", "en": "LONDON", "country": "英国",
+    "landmark": {"name": "大本钟", "en": "Big Ben (Elizabeth Tower)", "type": "big-ben", "tiers": 3, "note": "十一层石砌哥特钟楼，铁铸尖顶，米黄石身，四面钟盘"},
+    "scene": {"street": "威斯敏斯特桥南岸", "water": "river", "hills": "none", "trees": "伦敦梧桐", "weather": "细雨"},
+    "palette": {"accent": "#9A4F44", "colors": ["#C8BEA7", "#8B998C", "#6F6B63"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["红色电话亭", "红色双层巴士", "黑色出租车", "红色邮筒", "炸鱼薯条店", "酒吧吊招牌", "哥特窗", "泰晤士游船"],
+    "signs": ["PUB", "CHIPPY", "TEA"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Elizabeth_Tower", "https://en.wikipedia.org/wiki/Big_Ben"],
+    "composition": "钟楼从梧桐枝与河雾后露出"
+  },
+  {
+    "slug": "new-york", "cn": "纽约", "en": "NEW YORK", "country": "美国",
+    "landmark": {"name": "帝国大厦", "en": "Empire State Building", "type": "empire-state", "tiers": 3, "note": "一百零二层阶梯退台，米灰石灰岩，铝制尖塔"},
+    "scene": {"street": "第五大道34街街角", "water": "none", "hills": "none", "trees": "悬铃木", "weather": "晴"},
+    "palette": {"accent": "#B1814F", "colors": ["#C8B79E", "#8D9195", "#A45C46"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["黄色出租车", "热狗餐车", "消防梯", "地铁圆牌", "百老汇票牌", "咖啡纸杯", "报刊箱", "披萨店"],
+    "signs": ["DELI", "PIZZA", "BAGELS"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Empire_State_Building", "https://www.esbnyc.com/about/architecture-design"],
+    "composition": "塔尖从街角楼顶与消防梯间升起"
+  }
+]

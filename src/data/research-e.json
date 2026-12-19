@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "saint-petersburg", "cn": "圣彼得堡", "en": "SAINT PETERSBURG", "country": "俄罗斯",
+    "landmark": {"name": "滴血救世主教堂", "en": "Church of the Savior on Spilled Blood", "type": "savior-on-blood", "tiers": 1, "note": "五座洋葱顶，中央穹顶81米，红砖墙彩釉顶"},
+    "scene": {"street": "格里博耶多夫运河沿岸街", "water": "canal", "hills": "none", "trees": "椴树", "weather": "薄雾"},
+    "palette": {"accent": "#6F8F8B", "colors": ["#C8B7A3", "#8E9B8A", "#A96152"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["运河石栏与铁艺栏杆", "彩色马赛克穹顶", "老式无轨电车", "面包房橱窗", "套娃与琥珀摊", "桥头铜狮雕像", "湿石板路的倒影", "涅瓦河上的薄雾"],
+    "signs": ["ПЕКАРНЯ", "БУЛОЧНАЯ", "АПТЕКА"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Church_of_the_Saviour_on_Blood", "https://en.wikipedia.org/wiki/Church_of_the_Savior_on_Blood"],
+    "composition": "从运河对岸屋顶与树梢间露出"
+  },
+  {
+    "slug": "berlin", "cn": "柏林", "en": "BERLIN", "country": "德国",
+    "landmark": {"name": "勃兰登堡门", "en": "Brandenburg Gate", "type": "brandenburg-gate", "tiers": 1, "note": "十二根多立克柱，五条通道，顶立四马战车"},
+    "scene": {"street": "普伦茨劳贝格老公寓街区", "water": "none", "hills": "none", "trees": "椴树", "weather": "细雨"},
+    "palette": {"accent": "#A8946A", "colors": ["#C9C2B2", "#7F8677", "#B26A52"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["五层老公寓楼与彩绘窗框", "庭院入口的木门", "靠墙停放的自行车", "街角面包房", "电车轨道与架空线", "咖喱香肠摊", "U-Bahn 蓝色指示牌", "阳台上的花箱"],
+    "signs": ["BÄCKEREI", "SPÄTI", "APOTHEKE"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Brandenburg_Gate", "https://www.visitberlin.de/en/brandenburg-gate"],
+    "composition": "从公寓楼顶与椴树间露出门柱"
+  },
+  {
+    "slug": "paris", "cn": "巴黎", "en": "PARIS", "country": "法国",
+    "landmark": {"name": "埃菲尔铁塔", "en": "Eiffel Tower", "type": "eiffel-tower", "tiers": 1, "note": "三层观景台，镂空铁桁架，塔顶天线，褐灰"},
+    "scene": {"street": "蒙马特石板街与街角面包店", "water": "none", "hills": "hill", "trees": "悬铃木", "weather": "晴"},
+    "palette": {"accent": "#7C8794", "colors": ["#D9C7A7", "#A8B0A2", "#B9856C"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["奥斯曼式米色立面与铁艺阳台", "街角面包店的黄色遮阳篷", "露天咖啡座与藤椅", "地铁入口的绿色铁艺栏杆", "报亭与旧书摊", "二楼长窗与百叶", "石板路上的狗", "窗台花箱"],
+    "signs": ["BOULANGERIE", "CAFÉ", "LIBRAIRIE"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Eiffel_Tower", "https://en.wikipedia.org/wiki/Eiffel_Tower"],
+    "composition": "从奥斯曼屋顶与烟囱间露出塔尖"
+  },
+  {
+    "slug": "moscow", "cn": "莫斯科", "en": "MOSCOW", "country": "俄罗斯",
+    "landmark": {"name": "圣瓦西里大教堂", "en": "Saint Basil's Cathedral", "type": "st-basil", "tiers": 1, "note": "九座彩色洋葱顶，红砖塔身，高65米"},
+    "scene": {"street": "阿尔巴特步行老街", "water": "none", "hills": "none", "trees": "白桦", "weather": "小雪"},
+    "palette": {"accent": "#A8574B", "colors": ["#D8C4A0", "#6F8B79", "#C3A35B"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["彩色洋葱顶与金色小十字", "红砖墙与白色窗套", "克瓦斯饮料桶", "套娃与皮帽摊", "老式有轨电车", "街边冰淇淋亭", "积雪的树杈与路灯", "地铁站马赛克壁画"],
+    "signs": ["БУЛОЧНАЯ", "АПТЕКА", "КНИГИ"],
+    "reference_urls": ["https://commons.wikimedia.org/wiki/Category:Saint_Basil%27s_Cathedral", "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral"],
+    "composition": "从红场屋檐与白桦枝间露出穹顶"
+  }
+]

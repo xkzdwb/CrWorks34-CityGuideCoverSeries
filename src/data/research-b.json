@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "jinan", "cn": "济南", "en": "JINAN", "country": "中国",
+    "landmark": {"name": "超然楼", "en": "Chaoran Pavilion", "type": "pavilion", "tiers": 7, "note": "七层，铜绿瓦顶，汉白玉台基"},
+    "scene": {"street": "曲水亭街泉水人家", "water": "lake", "hills": "hill", "trees": "垂柳", "weather": "晴"},
+    "palette": {"accent": "#6F8A72", "colors": ["#DAD3C3", "#8F948A", "#A9B49C"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["垂柳拂岸", "满湖荷花", "青石泉渠", "白墙灰瓦", "泉水茶摊", "黑漆木门", "画舫船", "荷叶包"],
+    "signs": ["把子肉", "甜沫", "油旋"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E8%B6%85%E7%84%B6%E6%A5%BC", "https://wapbaike.baidu.com/item/%E6%9B%B2%E6%B0%B4%E4%BA%AD%E8%A1%97"],
+    "composition": "楼阁从柳梢与荷塘后升起"
+  },
+  {
+    "slug": "suzhou", "cn": "苏州", "en": "SUZHOU", "country": "中国",
+    "landmark": {"name": "北寺塔", "en": "North Temple Pagoda", "type": "pagoda", "tiers": 9, "note": "九级八面，砖身木檐，灰砖黑瓦"},
+    "scene": {"street": "平江路河街小巷", "water": "canal", "hills": "none", "trees": "香樟、垂柳", "weather": "薄雾"},
+    "palette": {"accent": "#8A5B4B", "colors": ["#DCD6C7", "#7E8886", "#9DA88F"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["粉墙黛瓦", "木格花窗", "评弹茶馆", "摇橹船", "石拱桥", "蓝印花布", "碧螺春茶旗", "苏绣绷架"],
+    "signs": ["碧螺春", "苏绣", "评弹"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E6%8A%A5%E6%81%A9%E5%AF%BA%E5%A1%94", "https://wapbaike.baidu.com/item/%E5%B9%B3%E6%B1%9F%E8%B7%AF"],
+    "composition": "塔身从粉墙与香樟后露出"
+  },
+  {
+    "slug": "qingdao", "cn": "青岛", "en": "QINGDAO", "country": "中国",
+    "landmark": {"name": "栈桥回澜阁", "en": "Huilan Pavilion", "type": "pier-pavilion", "tiers": 2, "note": "两层八角，双层飞檐，黄琉璃瓦"},
+    "scene": {"street": "中山路红瓦老街", "water": "sea", "hills": "hill", "trees": "法国梧桐、银杏", "weather": "晴"},
+    "palette": {"accent": "#A05A4A", "colors": ["#CEC5B4", "#83999A", "#A8B197"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["红瓦屋顶", "啤酒屋", "栈桥铁链", "莲花路灯", "德式老虎窗", "海边礁石", "帆船", "袋装啤酒"],
+    "signs": ["啤酒屋", "蛤蜊", "海菜凉粉"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E6%A0%88%E6%A1%A5", "https://wapbaike.baidu.com/item/%E5%85%AB%E5%A4%A7%E5%85%B3"],
+    "composition": "八角亭从红瓦与梧桐间探出"
+  },
+  {
+    "slug": "nanjing", "cn": "南京", "en": "NANJING", "country": "中国",
+    "landmark": {"name": "鸡鸣寺药师塔", "en": "Jiming Temple Medicine Buddha Pagoda", "type": "pagoda", "tiers": 7, "note": "八面七级，黄墙灰瓦，红漆木檐"},
+    "scene": {"street": "鸡鸣寺路樱花坡道", "water": "lake", "hills": "hill", "trees": "樱花、法桐", "weather": "薄雾"},
+    "palette": {"accent": "#9A5A50", "colors": ["#C6BFB0", "#8E967F", "#C2AA7E"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["明城墙青砖", "法桐落叶", "黄墙寺门", "樱花枝", "玄武湖荷叶", "香火炉", "石阶", "红灯笼"],
+    "signs": ["盐水鸭", "鸭血粉丝", "雨花石"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E9%B8%A1%E9%B8%A3%E5%AF%BA", "https://wapbaike.baidu.com/item/%E9%B8%A1%E9%B8%A3%E5%AF%BA%E8%B7%AF"],
+    "composition": "黄墙塔从法桐与城墙后露出"
+  },
+  {
+    "slug": "harbin", "cn": "哈尔滨", "en": "HARBIN", "country": "中国",
+    "landmark": {"name": "圣索菲亚教堂", "en": "Saint Sophia Cathedral", "type": "church-dome", "tiers": 2, "note": "红砖墙，绿洋葱穹顶，钟楼尖顶"},
+    "scene": {"street": "中央大街面包石街", "water": "river", "hills": "none", "trees": "榆树、丁香", "weather": "小雪"},
+    "palette": {"accent": "#94584C", "colors": ["#DAD4C8", "#97A3A3", "#6C7F72"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["面包石路", "俄式铁艺阳台", "马迭尔冰棍", "红砖穹顶", "套娃店", "冰雕", "老式路灯", "教堂鸽子"],
+    "signs": ["马迭尔", "秋林", "列巴"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E5%9C%A3%E7%B4%A2%E8%8F%B2%E4%BA%9A%E6%95%99%E5%A0%82", "https://wapbaike.baidu.com/item/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"],
+    "composition": "洋葱顶从街树与楼群间隆起"
+  },
+  {
+    "slug": "shaoxing", "cn": "绍兴", "en": "SHAOXING", "country": "中国",
+    "landmark": {"name": "八字桥", "en": "Bazi Bridge", "type": "water-town-bridge", "tiers": 1, "note": "单孔石梁桥，三河交汇，四组石阶"},
+    "scene": {"street": "八字桥直街台门水巷", "water": "canal", "hills": "hill", "trees": "香樟、垂柳", "weather": "细雨"},
+    "palette": {"accent": "#7A5B42", "colors": ["#D9D2C1", "#767E76", "#93A087"], "paper": "#F6F1E7", "ink": "#1D1C1A"},
+    "details": ["乌篷船", "青石板路", "台门", "黄酒坛", "蓝印花布", "河埠头", "石栏桥", "木格窗"],
+    "signs": ["咸亨", "黄酒", "茴香豆"],
+    "reference_urls": ["https://wapbaike.baidu.com/item/%E5%85%AB%E5%AD%97%E6%A1%A5", "https://wapbaike.baidu.com/item/%E4%BB%93%E6%A1%A5%E7%9B%B4%E8%A1%97"],
+    "composition": "石桥从河埠与乌篷船后横出"
+  }
+]
